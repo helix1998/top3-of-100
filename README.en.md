@@ -2,6 +2,8 @@
 
 # Top 3 of 100 (3% Clark3%) | A 100-to-3 ranking playbook in a Muse space beach skin (Muse空间沙滩皮肤)
 
+**This is a Muse space template — the "Top 3 of 100" ranking-space template.** It is for people whose saved items, ideas and questions keep piling up with no sense of priority; install it and you gain a ranking space where each board keeps only the best 3 of 100 candidates and must state how each differs from the other 97 — never padding to fill the slots. It belongs to the Muse space beach skin (Muse空间沙滩皮肤) family and is an unofficial personal project, not affiliated with Meta or Muse.
+
 > Out of 100, keep only 3. Every board must say how each pick differs from the other 97.
 
 **Top 3 of 100 is a pick-3-from-100 ranking playbook inside a Muse space beach skin (Muse空间沙滩皮肤)**: if you are looking for a Muse space skin or a Muse beach theme skin, or want a ranking space for your personal AI workspace where only the best 3 of 100 candidates survive, this method turns piles of saved ideas into real choices — each board first fills a candidate pool (honestly shown as x/100), then promotes a Top 3, and forces every pick to state "how it differs from the other 97". If you cannot fill three slots, leave them empty. Never pad.
