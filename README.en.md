@@ -33,7 +33,7 @@ It comes from a ranking space in real daily use: five boards (the 3 best questio
 
 **Valuable and fun** — not another bookmarking tool, but a Muse space playbook in real daily use: honest pool counts, no padding, a two-choice veto, MD/JSON export, with design notes and templates ready to copy into your own boards (best 3 books, 3 side-project ideas, 3 travel destinations…).
 
-**Core promise: AI without the anxiety, with comfort instead** — the heart of this Muse space beach skin is not a color scheme; it turns using AI from anxiety into comfort. However many candidates pile up, nothing nags you; the pool fills slowly at x/100; an empty Top 3 slot is not a failure — "one slot short, no padding" is itself the attitude.
+**Core value: AI without the anxiety, with comfort instead** — the heart of this Muse space beach skin is not a color scheme; it turns using AI from anxiety into comfort. However many candidates pile up, nothing nags you; the pool fills slowly at x/100; an empty Top 3 slot is not a failure — "one slot short, no padding" is itself the attitude.
 
 ## The five boards (swap in your own)
 
