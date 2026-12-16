@@ -119,3 +119,7 @@
 ---
 
 Created by Tan (@helix1998) — Top 3 of 100 (3% Clark3%)
+
+## スター履歴
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/top3-of-100&type=Date)](https://star-history.com/#helix1998/top3-of-100&Date)

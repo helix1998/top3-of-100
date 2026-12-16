@@ -119,3 +119,7 @@ Top 3 of 100 (3% Clark3%) is a ranking playbook inside a Muse space beach skin (
 ---
 
 Created by Tan (@helix1998) — Top 3 of 100 (3% Clark3%)
+
+## 星标增长
+
+[![Star History Chart](https://api.star-history.com/svg?repos=helix1998/top3-of-100&type=Date)](https://star-history.com/#helix1998/top3-of-100&Date)
